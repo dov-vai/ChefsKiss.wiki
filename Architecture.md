@@ -17,8 +17,7 @@ Manual dependency injection is used to initialize the ViewModel class objects.
 
 # Database
 
-![Database Architecture](https://github.com/dov-vai/ChefsKiss/assets/160327869/85b4bb22-70d5-46c1-8fe0-8e76be889a9d)
-
+![Database Architecture](https://github.com/dov-vai/ChefsKiss/assets/160327869/acac4d1d-eb96-4c03-9b48-c7991f75b558)
 
 
 
