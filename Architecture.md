@@ -1,6 +1,6 @@
 # Application
 
-Chef's Kiss uses the recommended Jetpack Compose architecture. 
+Chef's Kiss uses the recommended Jetpack Compose architecture. Read more [here](https://developer.android.com/develop/ui/compose/architecture).
 
 All of the composables defined in the UI source directory use the MVVM (Model-View-ViewModel) architecture as seen below. 
 
@@ -22,5 +22,7 @@ Manual dependency injection is used to initialize the ViewModel class objects.
 A restriction that is not enforced programmatically is that the date in the planner_recipes table must be written as a string in the format of yyyy-mm-dd.
 
 That is also mentioned in the code as a reminder.
+
+# Project structure
 
 
