@@ -24,7 +24,11 @@ Chef's Kiss is a recipe keeper application for Android written using [Jetpack Co
 
 # Building
 
-The easiest method is to to load the project using Android Studio and build from there.
+Prerequisites:
+- Android Studio (optional)
+- Android SDK 34
+
+The easiest way is to to load the project using Android Studio and build from there.
 
 However, it can also be done using the command line, in the project root directory run:
 
@@ -36,6 +40,7 @@ or for debug mode:
 ./gradlew app::assembleDebug
 ```
 
+After that find the built APK file in /
 
 
 
