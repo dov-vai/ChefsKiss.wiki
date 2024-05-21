@@ -19,5 +19,8 @@ Manual dependency injection is used to initialize the ViewModel class objects.
 
 ![Database Architecture](https://github.com/dov-vai/ChefsKiss/assets/160327869/acac4d1d-eb96-4c03-9b48-c7991f75b558)
 
+A non-enforced restriction programatically is that the date in the planner_recipes table must be written as a string in the format of yyyy-mm-dd.
+
+That is also mentioned in the code as a reminder.
 
 
