@@ -40,7 +40,7 @@ or for debug mode:
 ./gradlew app::assembleDebug
 ```
 
-After that find the built APK file in /
+After that find the built APK file in app/build/outputs/apk/release/app-release.apk
 
 
 
