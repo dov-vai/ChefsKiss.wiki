@@ -25,4 +25,36 @@ That is also mentioned in the code as a reminder.
 
 # Project structure
 
-
+```
+.
+└── chefskiss
+    ├── ChefsKissApplication.kt               - entry point of the app
+    ├── data                                  - models and utilities directory
+    │   ├── AppContainer.kt                   - contains the classes to be injected into view models
+    │   ├── config
+    │   ├── datasources
+    │   ├── enums
+    │   ├── ingredient
+    │   ├── pdf
+    │   ├── recipe
+    │   ├── RecipeDatabase.kt
+    │   ├── tag
+    │   └── utils
+    └── ui                                    - composables directory (split into directories of screen + view model)
+        ├── app
+        ├── AppViewModelProvider.kt           - view model factory that initializes the required view models
+        ├── components                        - reuseable composables directory
+        │   ├── filter
+        │   ├── picker
+        │   ├── search
+        │   └── viewmodel
+        │       └── BaseViewModel.kt          - abstract view model that is reused for snackbar messages
+        ├── homescreen
+        ├── mealplanner
+        ├── navigation
+        ├── recipescreen
+        ├── selectionscreen
+        ├── shoppinglist
+        ├── theme
+        └── timer
+```
